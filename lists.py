@@ -58,3 +58,32 @@ fav_movies[1] = "The Lord of the Rings"
 fav_movies.pop(2) 
 print(fav_movies)  
 print(len(fav_movies))  
+
+
+
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+----------------LISTS HOMEWORK----------------
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+print("1. Creating a list:")
+pets = ["dog", "cat", "rabbit", "hamster"]
+print(f"List: {pets}")
+print(f"Length: {len(pets)}\n")
+
+print("2. Accessing items by index:")
+print(f"The pet at index 1 is: {pets[1]}\n")
+
+print("3. Replacing values:")
+pets[2] = "guinea pig"
+print(f"List: {pets}")
+print(f"Length: {len(pets)}\n")
+
+print("4. Removing items (by value):")
+pets.remove("hamster")
+print(f"List: {pets}")
+print(f"Length: {len(pets)}\n")
+
+print("5. Removing items (by index):")
+pets.pop(0)
+print(f"List: {pets}")
+print(f"Length: {len(pets)}\n")
